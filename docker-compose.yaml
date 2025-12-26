@@ -1,0 +1,11 @@
+services:
+  publisher:
+    container_name: publisher
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: release-stage
+    image: publisher
+    env_file:
+      - .env
+      - .env.template
